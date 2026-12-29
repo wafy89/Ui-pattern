@@ -46,3 +46,4 @@ See [`styles/`](styles/README.md) — 29 design styles, each in its own folder w
 ## Notes
 
 - [`notes/seo-aeo-geo.md`](notes/seo-aeo-geo.md) — SEO vs AEO vs GEO, with a practical checklist
+- [`notes/claude-opencode-workflow.md`](notes/claude-opencode-workflow.md) — Claude Pro + OpenCode Go + Matt Pocock skills workflow, with difficulty triage and human-in-the-loop review
