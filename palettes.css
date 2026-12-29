@@ -1,0 +1,52 @@
+/* Premium UI colour palettes — source: @uiuxaadi on Instagram
+   https://www.instagram.com/p/Dgu-5vuGKJ-/ */
+
+:root {
+  /* Teal Mint Luxury — health, fintech, SaaS, wellness */
+  --teal-mint-1: #134E4A;
+  --teal-mint-2: #0F766E;
+  --teal-mint-3: #14B8A6;
+  --teal-mint-4: #5EEAD4;
+  --teal-mint-5: #CCFBF1;
+  --teal-mint-6: #F0FDFA;
+
+  /* Modern Neutral Luxury — corporate, SaaS, fintech, premium */
+  --modern-neutral-1: #111827;
+  --modern-neutral-2: #374151;
+  --modern-neutral-3: #6B7280;
+  --modern-neutral-4: #D1D5DB;
+  --modern-neutral-5: #E5E7EB;
+  --modern-neutral-6: #F9FAFB;
+
+  /* Nordic Blue Luxury — SaaS, fintech, corporate, tech */
+  --nordic-blue-1: #0F172A;
+  --nordic-blue-2: #1D4ED8;
+  --nordic-blue-3: #3B82F6;
+  --nordic-blue-4: #93C5FD;
+  --nordic-blue-5: #DBEAFE;
+  --nordic-blue-6: #F8FAFF;
+
+  /* Crimson Rose Luxury — fashion, beauty, lifestyle, premium */
+  --crimson-rose-1: #7F1D1D;
+  --crimson-rose-2: #DC2626;
+  --crimson-rose-3: #F87171;
+  --crimson-rose-4: #FCA5A5;
+  --crimson-rose-5: #FEE2E2;
+  --crimson-rose-6: #FFF5F5;
+
+  /* Royal Violet Luxury — tech, creativity, education, premium */
+  --royal-violet-1: #4C1D95;
+  --royal-violet-2: #7C3AED;
+  --royal-violet-3: #A78BFA;
+  --royal-violet-4: #C4B5FD;
+  --royal-violet-5: #EDE9FE;
+  --royal-violet-6: #FAF5FF;
+
+  /* Blush Pink Luxury — beauty, fashion, lifestyle, creative */
+  --blush-pink-1: #9D174D;
+  --blush-pink-2: #DB2777;
+  --blush-pink-3: #F472B6;
+  --blush-pink-4: #FDA4AF;
+  --blush-pink-5: #FBCFE8;
+  --blush-pink-6: #FFF1F6;
+}
