@@ -2,7 +2,7 @@
 
 أثيري/حالم: ضباب، إضاءة ناعمة، ألوان باستيل شفافة
 
-![Ethereal](screenshot.webp)
+![Ethereal](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

@@ -2,7 +2,7 @@
 
 تايبوغرافي فاخرة: خطوط Serif كبيرة، مساحات واسعة، ذهبي/أسود
 
-![Luxury Typography](screenshot.png)
+![Luxury Typography](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

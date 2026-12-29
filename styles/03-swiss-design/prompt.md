@@ -2,7 +2,7 @@
 
 التصميم السويسري: شبكة صارمة، خطوط Helvetica، محاذاة يسارية وألوان محدودة
 
-![Swiss Design](screenshot.webp)
+![Swiss Design](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

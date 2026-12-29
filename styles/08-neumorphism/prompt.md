@@ -2,7 +2,7 @@
 
 نيومورفيزم: عناصر تبدو مضغوطة/بارزة من الخلفية بظلال ناعمة
 
-![Neumorphism](screenshot.webp)
+![Neumorphism](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

@@ -2,7 +2,7 @@
 
 تصميم تحريري كالمجلات: أعمدة، عناوين ضخمة وصور كبيرة
 
-![Editorial Design](screenshot.png)
+![Editorial Design](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

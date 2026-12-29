@@ -2,7 +2,7 @@
 
 كلاسيكية جديدة: أعمدة، تناظر، خطوط Serif أنيقة وألوان هادئة
 
-![Neo-classical](screenshot.png)
+![Neo-classical](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

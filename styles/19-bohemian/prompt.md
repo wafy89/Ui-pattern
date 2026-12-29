@@ -2,7 +2,7 @@
 
 بوهيمي: ألوان ترابية، أنماط إثنية، خامات طبيعية
 
-![Bohemian](screenshot.webp)
+![Bohemian](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

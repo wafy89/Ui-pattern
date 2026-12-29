@@ -2,7 +2,7 @@
 
 زحمة مقصودة: ألوان صارخة، طبقات، أنماط متداخلة وطاقة عالية
 
-![Maximalism](screenshot.webp)
+![Maximalism](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

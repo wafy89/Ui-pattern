@@ -2,7 +2,7 @@
 
 سايبركور: واجهات تقنية، شبكات، نصوص مونو وألوان حمضية
 
-![Cybercore](screenshot.webp)
+![Cybercore](screenshot.jpg)
 
 ## Prompt (copy-paste)
 
@@ -16,4 +16,4 @@ Design a modern website landing page in Cybercore style: tech interface elements
 Cybercore style UI design mockup, tech interface elements, grids and wireframes, monospace text, acid colours, digital artefacts, hacker aesthetic, high-quality presentation, clean composition --style raw
 ```
 
-Image source: https://www.dev-power.com/
+Image source: https://techotakulab.com/

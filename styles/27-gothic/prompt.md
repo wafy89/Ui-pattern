@@ -2,7 +2,7 @@
 
 قوطي: أسود، خطوط قوطية، أقواس مدببة وأجواء داكنة
 
-![Gothic](screenshot.png)
+![Gothic](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

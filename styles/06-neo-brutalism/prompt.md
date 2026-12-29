@@ -2,7 +2,7 @@
 
 نيو-بروتاليزم: حدود سوداء، ظلال صلبة مزاحة، ألوان باستيل/صارخة
 
-![Neo-Brutalism](screenshot.webp)
+![Neo-Brutalism](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

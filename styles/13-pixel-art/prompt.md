@@ -2,7 +2,7 @@
 
 بكسل آرت: رسوم 8/16-بت، حواف مسننة وألوان محدودة
 
-![Pixel Art](screenshot.png)
+![Pixel Art](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

@@ -2,7 +2,7 @@
 
 زجاجية: بطاقات شفافة ضبابية فوق خلفيات ملوّنة
 
-![Glassmorphism](screenshot.webp)
+![Glassmorphism](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

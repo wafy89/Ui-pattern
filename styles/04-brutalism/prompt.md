@@ -2,7 +2,7 @@
 
 خام وصريح: حدود سوداء سميكة، ألوان مسطحة، بدون تجميل
 
-![Brutalism](screenshot.webp)
+![Brutalism](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

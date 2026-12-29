@@ -2,7 +2,7 @@
 
 سكرابوك: قصاصات ورق، شريط لاصق، صور بولارويد وخط يد
 
-![Scrapbook](screenshot.png)
+![Scrapbook](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

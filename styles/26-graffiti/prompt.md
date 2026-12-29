@@ -2,7 +2,7 @@
 
 غرافيتي: رشّ ألوان، خطوط ستريت آرت وجدران
 
-![Graffiti](screenshot.webp)
+![Graffiti](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

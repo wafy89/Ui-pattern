@@ -2,7 +2,7 @@
 
 سريالية: صور حالمة، عناصر غير منطقية وتركيبات غريبة
 
-![Surrealism](screenshot.webp)
+![Surrealism](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

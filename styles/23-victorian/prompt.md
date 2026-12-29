@@ -2,7 +2,7 @@
 
 فيكتوري: زخارف غنية، خطوط مزخرفة وألوان عميقة
 
-![Victorian](screenshot.webp)
+![Victorian](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

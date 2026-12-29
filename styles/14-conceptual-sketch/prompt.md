@@ -2,7 +2,7 @@
 
 اسكتش مفاهيمي: رسم يدوي، خطوط قلم رصاص وملاحظات
 
-![Conceptual Sketch](screenshot.png)
+![Conceptual Sketch](screenshot.jpg)
 
 ## Prompt (copy-paste)
 

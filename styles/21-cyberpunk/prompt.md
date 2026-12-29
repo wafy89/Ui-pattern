@@ -2,7 +2,7 @@
 
 سايبربانك: نيون وردي/سماوي على أسود، غليتش ومستقبلية
 
-![Cyberpunk](screenshot.webp)
+![Cyberpunk](screenshot.jpg)
 
 ## Prompt (copy-paste)
 
