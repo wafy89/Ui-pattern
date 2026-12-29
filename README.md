@@ -42,3 +42,7 @@ Beauty, fashion, lifestyle and creative brands.
 ## Design styles
 
 See [`styles/`](styles/README.md) — 29 design styles, each in its own folder with a prompt and screenshot.
+
+## Notes
+
+- [`notes/seo-aeo-geo.md`](notes/seo-aeo-geo.md) — SEO vs AEO vs GEO, with a practical checklist
