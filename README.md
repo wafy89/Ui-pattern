@@ -11,6 +11,7 @@
 | 🎨 تصميم الواجهات | 29 ستايل تصميم بصور وبرومبتات جاهزة + 6 باليتات ألوان + معرض تصفح | [`ui-design/`](ui-design/) |
 | 🛠️ Workflow البرمجة | خطة Claude Pro + OpenCode Go + Matt Pocock Skills، تصنيف صعوبة الـ tickets، ريفيو بطبقتين وHuman in the Loop، وتنظيم GitHub | [`workflow/`](workflow/) |
 | 📣 التسويق والظهور | SEO vs AEO vs GEO مع Checklist عملية | [`marketing/`](marketing/) |
+| 🤖 أخبار الذكاء الاصطناعي | إيجازات أسبوعية محفوظة من مصادر عربية | [`ai-news/`](ai-news/) |
 | 🧰 أدوات الوكيل | Agent Reach لقراءة YouTube والمنصات، وأدوات وسكيلز بنرجعلها وقت الإعداد | [`tools/`](tools/) |
 
 ## كيف تستخدمه
